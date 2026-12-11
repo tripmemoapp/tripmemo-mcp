@@ -14,5 +14,14 @@
   "repository": {
     "url": "https://github.com/tripmemoapp/tripmemo-mcp",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://tripmemo.app/tripmemo-shell-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }
